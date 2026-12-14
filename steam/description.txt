@@ -7,6 +7,7 @@ My Mods
 - ExitToDesktop: https://steamcommunity.com/sharedfiles/filedetails/?id=3748205321 - qol
 - RememberCardSort: https://steamcommunity.com/sharedfiles/filedetails/?id=3748206153 - qol
 - MoreTino: https://steamcommunity.com/sharedfiles/filedetails/?id=3748206477 - memes
+- MerchantUnbound: https://steamcommunity.com/sharedfiles/filedetails/?id=3811520618 - memes
 
 Translations
 The "Save and Exit to Desktop" button label is localized in-game into 12 languages:
